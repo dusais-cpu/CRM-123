@@ -1,20 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Creator Outreach CRM — Demo</title>
-<style>
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f6f7f9; }
-  #root { min-height: 100vh; }
-  button, select, input { font-family: inherit; }
-</style>
-</head>
-<body>
-<div id="root"></div>
-<script>/**
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Creator Outreach CRM — Demo (build 9)</title><style>*{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f6f7f9}#root{min-height:100vh}button,select,input,textarea{font-family:inherit}</style></head><body><div id="root"></div><script>/**
  * @license React
  * react.production.min.js
  *
@@ -45,8 +29,7 @@ render:a}};c.isValidElement=M;c.lazy=function(a){return{$$typeof:Aa,_payload:{_s
 c.useEffect=function(a,b){return g.current.useEffect(a,b)};c.useId=function(){return g.current.useId()};c.useImperativeHandle=function(a,b,c){return g.current.useImperativeHandle(a,b,c)};c.useInsertionEffect=function(a,b){return g.current.useInsertionEffect(a,b)};c.useLayoutEffect=function(a,b){return g.current.useLayoutEffect(a,b)};c.useMemo=function(a,b){return g.current.useMemo(a,b)};c.useReducer=function(a,b,c){return g.current.useReducer(a,b,c)};c.useRef=function(a){return g.current.useRef(a)};
 c.useState=function(a){return g.current.useState(a)};c.useSyncExternalStore=function(a,b,c){return g.current.useSyncExternalStore(a,b,c)};c.useTransition=function(){return g.current.useTransition()};c.version="18.3.1"});
 })();
-</script>
-<script>/**
+</script><script>/**
  * @license React
  * react-dom.production.min.js
  *
@@ -313,10 +296,7 @@ c,!1,d,e);a[Ja]=b.current;sc(8===a.nodeType?a.parentNode:a);return new Xf(b)};Q.
 var d=null!=c&&c.hydratedSources||null,e=!1,f="",g=aj;null!==c&&void 0!==c&&(!0===c.unstable_strictMode&&(e=!0),void 0!==c.identifierPrefix&&(f=c.identifierPrefix),void 0!==c.onRecoverableError&&(g=c.onRecoverableError));b=Wi(b,null,a,1,null!=c?c:null,e,!1,f,g);a[Ja]=b.current;sc(a);if(d)for(a=0;a<d.length;a++)c=d[a],e=c._getVersion,e=e(c._source),null==b.mutableSourceEagerHydrationData?b.mutableSourceEagerHydrationData=[c,e]:b.mutableSourceEagerHydrationData.push(c,e);return new Ud(b)};Q.render=
 function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmountComponentAtNode=function(a){if(!Vd(a))throw Error(m(40));return a._reactRootContainer?(yb(function(){Wd(null,null,a,!1,function(){a._reactRootContainer=null;a[Ja]=null})}),!0):!1};Q.unstable_batchedUpdates=Tf;Q.unstable_renderSubtreeIntoContainer=function(a,b,c,d){if(!Vd(c))throw Error(m(200));if(null==a||void 0===a._reactInternals)throw Error(m(38));return Wd(a,b,c,!1,d)};Q.version="18.3.1-next-f1338f8080-20240426"});
 })();
-</script>
-<script>
-try {
-const {
+</script><script>try{const {
   useState,
   useMemo
 } = React;
@@ -393,13 +373,15 @@ const mk = (name, website, person, region, stage, lastContacted, email) => ({
   person,
   region,
   stage,
-  lastContacted
+  lastContacted,
+  notes: "",
+  todo: ""
 });
 const SEED = {
   onboarding: {
     label: "Creator Onboarding",
     icon: "\u2726",
-    items: [mk("Lumen Park", "lumenpark.io", "Aisha", "US/UK", "Onboarded", "2026-06-23"), mk("Marble Fox", "marblefox.tv", "Dina", "SEA", "Discussion", "2026-06-22"), mk("Echo Valley", "echovalley.co", "Daulet", "CIS", "Follow-up Meeting", "2026-06-21"), mk("Saffron Reels", "saffronreels.com", "Daria", "HMT", "1st Meeting", "2026-06-16"), mk("Northwind", "northwind.studio", "Aisha", "US/UK", "2nd Follow-up", "2026-06-13"), mk("Paper Lantern", "paperlantern.gg", "Dina", "SEA", "Keep Warm", "2026-06-04"), mk("Tidal Co", "tidalco.media", "Daulet", "CIS", "Onboarded", "2026-06-24")]
+    items: [withNotes(mk("Lumen Park", "lumenpark.io", "Aisha", "US/UK", "Onboarded", "2026-06-23"), "Kickoff call went well. Confirmed content cadence of 2 videos/week. Keen on the revenue-share tier.", "Send signed agreement\nShare asset pack + brand guidelines\nIntro to ops contact"), mk("Marble Fox", "marblefox.tv", "Dina", "SEA", "Discussion", "2026-06-22"), withNotes(mk("Echo Valley", "echovalley.co", "Daulet", "CIS", "Follow-up Meeting", "2026-06-21"), "Second call: discussed exclusivity window. They want 3 months, we proposed 6. Revisiting next week.", "Draft revised term sheet\nCheck competitor offer they mentioned"), mk("Saffron Reels", "saffronreels.com", "Daria", "HMT", "1st Meeting", "2026-06-16"), mk("Northwind", "northwind.studio", "Aisha", "US/UK", "2nd Follow-up", "2026-06-13"), mk("Paper Lantern", "paperlantern.gg", "Dina", "SEA", "Keep Warm", "2026-06-04"), mk("Tidal Co", "tidalco.media", "Daulet", "CIS", "Onboarded", "2026-06-24")]
   },
   bd: {
     label: "BD",
@@ -407,6 +389,13 @@ const SEED = {
     items: [mk("Cobalt Studio", "cobaltstudio.dev", "Daulet", "SEA", "Discussion", "2026-06-24"), mk("Harbor Bloom", "harborbloom.io", "Aisha", "US/UK", "1st Meeting", "2026-06-20"), mk("Velvet Pine", "velvetpine.co", "Dina", "HMT", "1st Outreach", "2026-06-19"), mk("Crane & Co", "craneco.games", "Daria", "SEA", "2nd Follow-up", "2026-06-12"), mk("Aster Labs", "asterlabs.tv", "Daulet", "CIS", "Mapped", "2026-06-09"), mk("Glasshouse", "glasshouse.media", "Aisha", "US/UK", "Keep Warm", "2026-06-01"), mk("Rividian", "rividian.kz", "Dina", "CIS", "1st Outreach", "2026-06-18")]
   }
 };
+function withNotes(item, notes, todo) {
+  return {
+    ...item,
+    notes,
+    todo
+  };
+}
 const NAME_BITS_A = ["Amber", "Cedar", "Onyx", "Willow", "Quartz", "Hazel", "Vela", "Indigo", "Pine", "Ravel"];
 const NAME_BITS_B = ["Studio", "Labs", "Media", "Collective", "Works", "House", "Reels", "Co"];
 const TLDS = ["io", "co", "tv", "studio", "media", "gg", "dev"];
@@ -669,7 +658,7 @@ function App() {
       ...prev,
       [boardKey]: {
         ...prev[boardKey],
-        items: [...prev[boardKey].items, item]
+        items: [item, ...prev[boardKey].items]
       }
     }));
   }
@@ -705,7 +694,7 @@ function App() {
       fontSize: 11.5,
       color: "#9aa3b2"
     }
-  }, "Outreach workspace"))), /*#__PURE__*/React.createElement("div", {
+  }, "Outreach workspace ", "\u00B7", " build 9"))), /*#__PURE__*/React.createElement("div", {
     style: styles.navLabel
   }, "Overview"), /*#__PURE__*/React.createElement("button", {
     style: {
@@ -1178,6 +1167,7 @@ function Board({
   const [filterStage, setFilterStage] = useState("All");
   const [filterManager, setFilterManager] = useState("All");
   const [draft, setDraft] = useState(null);
+  const [expandedId, setExpandedId] = useState(null);
   const rows = board.items.filter(it => (filterStage === "All" || it.stage === filterStage) && (filterManager === "All" || it.person === filterManager));
   function openDraft() {
     const r = randomDraft();
@@ -1236,8 +1226,11 @@ function Board({
   }, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("th", {
     style: {
       ...styles.th,
-      paddingLeft: 18
+      paddingLeft: 14,
+      width: 96
     }
+  }, "Meeting"), /*#__PURE__*/React.createElement("th", {
+    style: styles.th
   }, "Name"), /*#__PURE__*/React.createElement("th", {
     style: styles.th
   }, "Website"), /*#__PURE__*/React.createElement("th", {
@@ -1252,15 +1245,38 @@ function Board({
     style: styles.th
   }, "Last contact"))), /*#__PURE__*/React.createElement("tbody", null, rows.map(it => {
     const s = staleness(it.lastContacted);
-    return /*#__PURE__*/React.createElement("tr", {
-      key: it.id,
+    const isOpen = expandedId === it.id;
+    const hasContent = it.notes && it.notes.trim() || it.todo && it.todo.trim();
+    return /*#__PURE__*/React.createElement(React.Fragment, {
+      key: it.id
+    }, /*#__PURE__*/React.createElement("tr", {
       style: {
         background: s === "red" ? "rgba(226,61,61,.05)" : s === "yellow" ? "rgba(240,162,60,.07)" : "#fff"
       }
     }, /*#__PURE__*/React.createElement("td", {
       style: {
         ...styles.td,
-        paddingLeft: 18,
+        paddingLeft: 14,
+        width: 96
+      }
+    }, /*#__PURE__*/React.createElement("button", {
+      onClick: () => setExpandedId(isOpen ? null : it.id),
+      title: "Meeting notes & to-do",
+      style: {
+        ...styles.meetingBtn,
+        ...(isOpen ? styles.meetingBtnOn : {}),
+        ...(hasContent && !isOpen ? styles.meetingBtnFilled : {})
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      style: {
+        ...styles.expandCaret,
+        transform: isOpen ? "rotate(90deg)" : "none"
+      }
+    }, "\u203A"), "Meeting", hasContent ? /*#__PURE__*/React.createElement("span", {
+      style: styles.meetingDot
+    }) : null)), /*#__PURE__*/React.createElement("td", {
+      style: {
+        ...styles.td,
         fontWeight: 600,
         color: "#1c2230"
       }
@@ -1326,7 +1342,48 @@ function Board({
       }
     }, /*#__PURE__*/React.createElement(StaleDot, {
       dateStr: it.lastContacted
-    })));
+    }))), isOpen ? /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("td", {
+      colSpan: 8,
+      style: styles.panelCell
+    }, /*#__PURE__*/React.createElement("div", {
+      style: styles.panel
+    }, /*#__PURE__*/React.createElement("div", {
+      style: styles.panelHead
+    }, "Meeting log ", "\u2014", " ", /*#__PURE__*/React.createElement("span", {
+      style: {
+        color: "#1c2230"
+      }
+    }, it.name)), /*#__PURE__*/React.createElement("div", {
+      style: styles.panelGrid
+    }, /*#__PURE__*/React.createElement("div", {
+      style: styles.panelCol
+    }, /*#__PURE__*/React.createElement("label", {
+      style: styles.panelLabel
+    }, "Meeting summary"), /*#__PURE__*/React.createElement("textarea", {
+      value: it.notes,
+      onChange: e => onField(boardKey, it.id, "notes", e.target.value),
+      placeholder: "What was discussed, decisions, next steps...",
+      style: styles.textarea
+    })), /*#__PURE__*/React.createElement("div", {
+      style: styles.panelCol
+    }, /*#__PURE__*/React.createElement("label", {
+      style: styles.panelLabel
+    }, "To-do"), /*#__PURE__*/React.createElement("textarea", {
+      value: it.todo,
+      onChange: e => onField(boardKey, it.id, "todo", e.target.value),
+      placeholder: "One task per line\ne.g. Send proposal",
+      style: styles.textarea
+    }))), /*#__PURE__*/React.createElement("div", {
+      style: styles.panelFoot
+    }, /*#__PURE__*/React.createElement("button", {
+      style: styles.panelDone,
+      onClick: () => setExpandedId(null)
+    }, "Done"), /*#__PURE__*/React.createElement("span", {
+      style: {
+        fontSize: 11.5,
+        color: "#9aa3b2"
+      }
+    }, "Saved automatically as you type."))))) : null);
   }), draft ? /*#__PURE__*/React.createElement("tr", {
     style: {
       background: "#f4f8ff"
@@ -1334,8 +1391,18 @@ function Board({
   }, /*#__PURE__*/React.createElement("td", {
     style: {
       ...styles.td,
-      paddingLeft: 18
+      paddingLeft: 14,
+      width: 96,
+      whiteSpace: "nowrap"
     }
+  }, /*#__PURE__*/React.createElement("button", {
+    style: styles.saveBtn,
+    onClick: commitDraft
+  }, "Save"), /*#__PURE__*/React.createElement("button", {
+    style: styles.cancelBtnSm,
+    onClick: () => setDraft(null)
+  }, "\u2715")), /*#__PURE__*/React.createElement("td", {
+    style: styles.td
   }, /*#__PURE__*/React.createElement("input", {
     autoFocus: true,
     value: draft.name,
@@ -1343,6 +1410,7 @@ function Board({
       ...draft,
       name: e.target.value
     }),
+    onKeyDown: e => e.key === "Enter" && commitDraft(),
     style: styles.cellInput,
     placeholder: "Creator name"
   })), /*#__PURE__*/React.createElement("td", {
@@ -1353,6 +1421,7 @@ function Board({
       ...draft,
       website: e.target.value
     }),
+    onKeyDown: e => e.key === "Enter" && commitDraft(),
     style: styles.cellInput,
     placeholder: "website.com"
   })), /*#__PURE__*/React.createElement("td", {
@@ -1363,6 +1432,7 @@ function Board({
       ...draft,
       email: e.target.value
     }),
+    onKeyDown: e => e.key === "Enter" && commitDraft(),
     style: styles.cellInput,
     placeholder: "email@domain.com"
   })), /*#__PURE__*/React.createElement("td", {
@@ -1407,26 +1477,17 @@ function Board({
       color: "#1c2230"
     }
   }, s2)))), /*#__PURE__*/React.createElement("td", {
-    style: styles.td
+    style: {
+      ...styles.td,
+      paddingRight: 14
+    }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
       fontSize: 12,
       color: "#9aa3b2"
     }
-  }, "today")), /*#__PURE__*/React.createElement("td", {
-    style: {
-      ...styles.td,
-      paddingRight: 14,
-      whiteSpace: "nowrap"
-    }
-  }, /*#__PURE__*/React.createElement("button", {
-    style: styles.saveBtn,
-    onClick: commitDraft
-  }, "Save"), /*#__PURE__*/React.createElement("button", {
-    style: styles.cancelBtn,
-    onClick: () => setDraft(null)
-  }, "Cancel"))) : /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("td", {
-    colSpan: 7,
+  }, "today"))) : /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("td", {
+    colSpan: 8,
     style: {
       padding: 0
     }
@@ -1749,6 +1810,126 @@ const styles = {
     background: "transparent",
     outline: "none"
   },
+  expandBtn: {
+    display: "inline-flex",
+    alignItems: "center",
+    gap: 2,
+    border: "1px solid #d9dde4",
+    background: "#fff",
+    color: "#9aa3b2",
+    borderRadius: 7,
+    padding: "4px 7px",
+    fontSize: 12,
+    cursor: "pointer",
+    lineHeight: 1
+  },
+  expandBtnOn: {
+    background: "#eef2fb",
+    borderColor: "#bcd0f7",
+    color: "#2c5fd6"
+  },
+  expandBtnFilled: {
+    borderColor: "#bcd0f7",
+    color: "#2c5fd6"
+  },
+  expandCaret: {
+    display: "inline-block",
+    transition: "transform .15s ease",
+    fontSize: 13
+  },
+  meetingBtn: {
+    display: "inline-flex",
+    alignItems: "center",
+    gap: 5,
+    border: "1px solid #d9dde4",
+    background: "#fff",
+    color: "#3a4151",
+    borderRadius: 7,
+    padding: "5px 10px",
+    fontSize: 12.5,
+    fontWeight: 600,
+    cursor: "pointer",
+    lineHeight: 1,
+    whiteSpace: "nowrap"
+  },
+  meetingBtnOn: {
+    background: "#2c5fd6",
+    borderColor: "#2c5fd6",
+    color: "#fff"
+  },
+  meetingBtnFilled: {
+    background: "#eef2fb",
+    borderColor: "#bcd0f7",
+    color: "#2c5fd6"
+  },
+  meetingDot: {
+    width: 6,
+    height: 6,
+    borderRadius: "50%",
+    background: "#2bb673",
+    marginLeft: 1
+  },
+  panelCell: {
+    padding: 0,
+    background: "#f7f9fc",
+    borderBottom: "1px solid #e3e8f0"
+  },
+  panel: {
+    padding: "16px 20px 18px 58px"
+  },
+  panelHead: {
+    fontSize: 12.5,
+    fontWeight: 700,
+    color: "#9aa3b2",
+    marginBottom: 12,
+    textTransform: "uppercase",
+    letterSpacing: ".04em"
+  },
+  panelGrid: {
+    display: "grid",
+    gridTemplateColumns: "1fr 1fr",
+    gap: 16
+  },
+  panelCol: {
+    display: "flex",
+    flexDirection: "column",
+    gap: 6
+  },
+  panelLabel: {
+    fontSize: 12.5,
+    fontWeight: 600,
+    color: "#3a4151"
+  },
+  textarea: {
+    width: "100%",
+    minHeight: 90,
+    resize: "vertical",
+    border: "1px solid #d9dde4",
+    borderRadius: 8,
+    padding: "10px 12px",
+    fontSize: 13,
+    lineHeight: 1.5,
+    color: "#1c2230",
+    background: "#fff",
+    outline: "none",
+    fontFamily: "inherit"
+  },
+  panelFoot: {
+    display: "flex",
+    alignItems: "center",
+    gap: 12,
+    marginTop: 12
+  },
+  panelDone: {
+    border: "none",
+    background: "#2c5fd6",
+    color: "#fff",
+    borderRadius: 7,
+    padding: "6px 16px",
+    fontSize: 12.5,
+    fontWeight: 600,
+    cursor: "pointer"
+  },
   primaryBtn: {
     border: "none",
     background: "#2c5fd6",
@@ -1789,6 +1970,80 @@ const styles = {
     color: "#69707d",
     cursor: "pointer"
   },
+  cancelBtnSm: {
+    border: "1px solid #d9dde4",
+    background: "#fff",
+    borderRadius: 7,
+    padding: "4px 8px",
+    fontSize: 12,
+    color: "#9aa3b2",
+    cursor: "pointer"
+  },
+  modalOverlay: {
+    position: "fixed",
+    inset: 0,
+    background: "rgba(20,28,45,.32)",
+    display: "flex",
+    alignItems: "flex-start",
+    justifyContent: "center",
+    paddingTop: 80,
+    zIndex: 50
+  },
+  modal: {
+    background: "#fff",
+    borderRadius: 14,
+    padding: 24,
+    width: 560,
+    maxWidth: "92vw",
+    boxShadow: "0 20px 60px rgba(20,28,45,.25)"
+  },
+  modalTitle: {
+    fontSize: 18,
+    fontWeight: 700,
+    color: "#1c2230",
+    marginBottom: 16
+  },
+  modalGrid: {
+    display: "grid",
+    gridTemplateColumns: "1fr 1fr",
+    gap: 14
+  },
+  modalField: {
+    display: "flex",
+    flexDirection: "column",
+    gap: 5
+  },
+  modalLabel: {
+    fontSize: 12,
+    fontWeight: 600,
+    color: "#69707d"
+  },
+  modalInput: {
+    border: "1px solid #d9dde4",
+    borderRadius: 8,
+    padding: "9px 11px",
+    fontSize: 14,
+    color: "#1c2230",
+    background: "#fff",
+    outline: "none",
+    width: "100%"
+  },
+  modalFoot: {
+    display: "flex",
+    justifyContent: "flex-end",
+    gap: 10,
+    marginTop: 20
+  },
+  modalSave: {
+    border: "none",
+    background: "#2c5fd6",
+    color: "#fff",
+    borderRadius: 8,
+    padding: "9px 20px",
+    fontSize: 14,
+    fontWeight: 600,
+    cursor: "pointer"
+  },
   addRow: {
     width: "100%",
     border: "none",
@@ -1819,12 +2074,4 @@ const styles = {
     borderRadius: "50%"
   }
 };
-ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(App));
-} catch (e) {
-  document.getElementById("root").innerHTML =
-    '<div style="padding:40px;font-family:sans-serif;color:#b00"><h2>Render error</h2><pre>' +
-    (e && e.stack ? e.stack : e) + '</pre></div>';
-}
-</script>
-</body>
-</html>
+ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(App));}catch(e){document.getElementById("root").innerHTML='<div style="padding:40px;color:#b00"><h2>Render error</h2><pre>'+(e&&e.stack?e.stack:e)+'</pre></div>';}</script></body></html>
